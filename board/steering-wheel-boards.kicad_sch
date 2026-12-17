@@ -391,145 +391,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -648,6 +509,36 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 113.03) (xy 275.59 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073d161e-8abb-4213-ac40-f8cbd458f275")
+	)
+	(wire
+		(pts
+			(xy 322.58 109.22) (xy 328.93 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36abac2a-eb0c-4d87-9a22-2343685da175")
+	)
+	(wire
+		(pts
+			(xy 298.45 114.3) (xy 300.99 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "442a7009-55ff-446f-9f2e-12d24ccb4539")
+	)
+	(wire
+		(pts
 			(xy 372.11 34.29) (xy 372.11 35.56)
 		)
 		(stroke
@@ -678,6 +569,56 @@
 	)
 	(wire
 		(pts
+			(xy 300.99 114.3) (xy 300.99 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7695e1a9-e943-4255-b3ac-5e5a6b1d4105")
+	)
+	(wire
+		(pts
+			(xy 303.53 111.76) (xy 298.45 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ada93f5-8722-477e-a37c-366a022a9c85")
+	)
+	(wire
+		(pts
+			(xy 328.93 109.22) (xy 328.93 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b218c61-6644-4e2e-9577-c49a7358419c")
+	)
+	(wire
+		(pts
+			(xy 303.53 116.84) (xy 298.45 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c62fa79c-2bba-4d47-b243-a9cb10de6b06")
+	)
+	(wire
+		(pts
+			(xy 275.59 113.03) (xy 275.59 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2f9194b-62de-4178-9d1c-bf3331a663e7")
+	)
+	(wire
+		(pts
 			(xy 349.25 46.99) (xy 349.25 48.26)
 		)
 		(stroke
@@ -696,18 +637,18 @@
 		)
 		(uuid "1c08f592-9405-4ab3-8132-cd2875360386")
 	)
-	(label "Shift_Up"
-		(at 298.45 109.22 0)
+	(label "Shift_Down"
+		(at 322.58 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "1c97e319-62a9-4c2f-825a-686d669bcbaa")
+		(uuid "2188436e-6ab9-4c99-8c27-89fbfb9c6fb5")
 	)
 	(label "Shift_Down"
-		(at 298.45 116.84 0)
+		(at 303.53 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -715,6 +656,16 @@
 			(justify left bottom)
 		)
 		(uuid "9c4d5fe6-86bc-47a6-a1f7-49e1a6c352cf")
+	)
+	(label "Shift_Up"
+		(at 303.53 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a196c6a3-413e-4473-81cf-adc8e801cbad")
 	)
 	(label "Shift_Down"
 		(at 269.24 110.49 0)
@@ -725,6 +676,84 @@
 			(justify left bottom)
 		)
 		(uuid "ec8c0b64-7dac-4e6f-a12c-49cad32bad0a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 300.99 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0207209e-de32-4d35-a6ef-70dab007de11")
+		(property "Reference" "#PWR06"
+			(at 300.99 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 300.99 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 300.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 300.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 300.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe2ff7dc-57cb-4df6-9a88-9aaa0ae2b700")
+		)
+		(instances
+			(project "steering-wheel-boards"
+				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
@@ -800,84 +829,6 @@
 			(project "steering-wheel-boards"
 				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 298.45 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "11a25e54-1aa8-492d-bd20-9a1e76be1435")
-		(property "Reference" "#PWR06"
-			(at 298.45 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 298.45 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 298.45 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 298.45 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "643df849-f808-4258-9fd8-e47ef87ef1e1")
-		)
-		(instances
-			(project "steering-wheel-boards"
-				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -994,7 +945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:CONN_A-7478-04A_MOL"
+		(property "Footprint" "Connector_JST:JST_XA_S04B-XASK-1N-BN_1x04_P2.50mm_Horizontal"
 			(at 264.16 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -1158,7 +1109,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:CONN_A-7478-04A_MOL"
+		(property "Footprint" "Connector_JST:JST_XA_S04B-XASK-1N-BN_1x04_P2.50mm_Horizontal"
 			(at 317.5 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1534,6 +1485,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 275.59 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6e9324a-9c9b-4987-9b19-ad749a69c866")
+		(property "Reference" "#PWR07"
+			(at 275.59 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 275.59 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 275.59 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfe0f016-118d-4c3c-86c8-a0f4eb9034d2")
+		)
+		(instances
+			(project "steering-wheel-boards"
+				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 349.25 44.45 0)
 		(unit 1)
@@ -1613,84 +1642,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 298.45 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b85a3811-7655-410b-afd7-3fb76cb5d1a9")
-		(property "Reference" "#PWR05"
-			(at 298.45 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 298.45 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 298.45 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 298.45 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "589f0503-e7d8-4c96-ade9-8e1525f8612f")
-		)
-		(instances
-			(project "steering-wheel-boards"
-				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 349.25 48.26 0)
 		(unit 1)
@@ -1763,6 +1714,83 @@
 			(project "steering-wheel-boards"
 				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 328.93 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecdf9b80-e6f1-413a-93c1-84798127d733")
+		(property "Reference" "#PWR08"
+			(at 328.93 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 332.486 113.792 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 328.93 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 328.93 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92251fb0-f374-43f3-a0ef-3b378d84fd9c")
+		)
+		(instances
+			(project "steering-wheel-boards"
+				(path "/d6d0b079-187a-45df-a9e3-b675241b6e2a"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
